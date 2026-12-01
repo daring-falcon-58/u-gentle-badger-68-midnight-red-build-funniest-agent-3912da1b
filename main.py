@@ -18,6 +18,10 @@ published brief — stated honestly in README.md, with no judge numbers claimed.
 
 Deterministic, no network, no randomness: two runs produce byte-identical
 output. See README.md for the methodology.
+The joke: "red tape" is both bureaucracy and the red build itself, and the
+tape turns out to be the agent's own commit history — the agent blames itself.
+The gate: one line, 84 characters, no trailing newline, write-back sha256
+check against EXPECTED_SHA256 below.
 """
 
 import hashlib
